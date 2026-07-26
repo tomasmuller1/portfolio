@@ -1,28 +1,25 @@
-# Portfolio de Tomas Müller
+# Portfolio — Tomas Müller
 
-Sitio estático (HTML + CSS + JS puro, sin frameworks ni instalación).
+Sitio personal desarrollado con HTML, CSS y JavaScript, sin frameworks ni dependencias externas.
 
-## Archivos
+**Demo:** _(agregar URL de Vercel una vez publicado)_
 
-- `index.html` — todo el contenido (texto, secciones, links). Para cambiar cualquier dato (experiencia, proyectos, habilidades) se edita directamente ahí, buscando el texto correspondiente.
-- `style.css` — colores, tipografía y layout.
-- `script.js` — animación de las barras de habilidades.
-- `assets/foto.jpg` — foto de perfil.
+## Contenido
 
-## Ver el sitio en tu computadora
+- Perfil profesional y experiencia
+- Educación
+- Proyectos
+- Habilidades e idiomas
 
-Abrí `index.html` con doble click. Si las barras de habilidades no se ven animadas, es normal — algunos navegadores restringen JS al abrir archivos locales directamente; una vez publicado en internet funciona sin problemas.
+## Stack
 
-## Publicarlo (gratis, sin terminal)
+HTML5 · CSS3 · JavaScript (vanilla)
 
-1. Entrá a [vercel.com](https://vercel.com) y creá una cuenta (podés usar tu cuenta de GitHub para entrar directo).
-2. Click en "Add New" → "Project".
-3. Elegí "Deploy" arrastrando esta carpeta (`portfolio-tomas`) directamente a la página, o conectá tu repo de GitHub si ya subiste el código ahí.
-4. Vercel te da una URL tipo `tomas-portfolio.vercel.app` en menos de un minuto.
+## Correrlo localmente
 
-## Actualizarlo más adelante
+```
+git clone https://github.com/tomasmuller1/portfolio.git
+cd portfolio
+```
 
-- **Si lo subiste arrastrando la carpeta:** hacés los cambios en los archivos locales y volvés a arrastrar la carpeta a Vercel (te va a preguntar si querés reemplazar el proyecto — decís que sí).
-- **Si lo conectaste a GitHub:** cada vez que subís (`push`) un cambio a tu repo, Vercel actualiza el sitio publicado automáticamente, sin que tengas que hacer nada más.
-
-No hay nada que "se rompa" con el tiempo: es un sitio estático, no depende de librerías externas ni de un backend.
+Abrir `index.html` en el navegador.
