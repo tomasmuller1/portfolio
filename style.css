@@ -58,7 +58,7 @@ body {
 .subtitle {
   margin: 0 0 8px;
   font-size: 1.05rem;
-  color: #dce8ff;
+  color: #eef4ff;
 }
 
 .location {
@@ -66,7 +66,7 @@ body {
   align-items: center;
   gap: 6px;
   margin: 0 0 18px;
-  color: #cfe0ff;
+  color: #eef4ff;
   font-size: 0.92rem;
 }
 
